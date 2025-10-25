@@ -1,6 +1,6 @@
 {
-    "token": "",
-    "use_webhook": false,
-    "webhook_url": "",
+    "token": "MTEzOTU2MTY5NjA5NzIyNjc5Mw.Gkxfi9.g_8voupIIUW3AU0wKdRKG0MVItuSe6wC1V8q_E",
+    "use_webhook": true,
+    "webhook_url": "https://canary.discord.com/api/webhooks/1431752345766596670/qvTjN7TWMc3-jGW89f4iP86TNKmRAEtRMZa3P0oUokQLJ1RV9Cge8BAjRCzSLDihUZWD",
     "channels": []
 }
